@@ -918,5 +918,5 @@ Figure 1 · Guibin Zhang et al. · [Paper](https://aclanthology.org/2026.finding
   High-levelπh exploits current skills while a decoupledπimp perturbs near the offline skill manifold. High-return trajectories enter persistentBon, both guidingπimp and retraining skill encoderq, priorp and low-levelπl. Skill refinement everyKiter resetsπh. An online reward model assigns each offline trajectory its maximum predicted return across tasks forsoftmax prioritization; β mixes online/offline data according to average returns. The improvement policy, reward predictor, high-return online buffer and skill encoder/prior/executor update continually. New skills change later rollouts, and outcome feedback progressively cleans the training distribution, beyond one offline skill-training stage on fixed noisy data.
 
 ## Contributing
-
+ 
 [Contributing](CONTRIBUTING.md)
