@@ -9,7 +9,7 @@ Research on model and data evolution, persistent skills and experience, editable
 
 **Co-evolve memory contents and memory architectures.** MemEvolve defines an editable space through Encode, Store, Retrieve and Manage. Inner loops accumulate experience; outer loops diagnose and redesign architectures using performance, cost and latency. The complete framework retains candidate selection, Pareto ranking and diagnosis/design loops. Account for task execution, candidate evaluation and offline architecture search separately.
 
-Figure 2 · Guibin Zhang et al. · [Paper](https://proceedings.mlr.press/v306/zhang26fa.html) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Guibin Zhang et al. · [Paper](https://proceedings.mlr.press/v306/zhang26fa.html) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 
 **Research resources:** [Data and metrics](#data-and-metrics) · [Author code and resources](#code-and-resources) · [Figure credits](docs/figure-credits.md)
